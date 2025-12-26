@@ -1,0 +1,5 @@
+/* Override untuk memperbesar logo navbar */
+.navbar-brand-image {
+    height: 4.5rem; /* Ubah dari 2rem menjadi 4rem untuk memperbesar */
+    width: auto;
+}
