@@ -6,15 +6,14 @@
         </button>
         <h1 class="navbar-brand navbar-brand-autodark">
             <a href=".">
-                <img src="{{ asset('tabler/static/icon-521.png') }}" width="50" height="50" alt="Tabler"
-                    class="navbar-brand-image">
+                <img src="{{ asset('tabler/static/icon-512.png') }}" style="width: 60px; height: 60px;" alt="Tabler">
             </a>
         </h1>
         <p style="font-family: Helvetica; font-weight: bold; margin-top: 5px; weight: 6 rem; text-align: center;">Presensi Karyawan</p>
         <div class="nav-item dropdown" style="margin-left: 10px;">
             <a href="#" class="nav-link d-flex lh-1 text-reset p-0" data-bs-toggle="dropdown"
                 aria-label="Open user menu">
-                <span class="avatar avatar-sm" style="background-image: url(./static/avatars/000m.jpg)"></span>
+                <span class="avatar avatar-sm" style="background-image: url('{{ asset('tabler/static/avatars/avatar1.png') }}');"></span>
                 <div class="d-none d-xl-block ps-2">
                     <div>{{ Auth::guard('user')->user()->name }}</div>
                     <div class="mt-1 small text-muted">
